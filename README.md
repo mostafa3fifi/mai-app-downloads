@@ -5,6 +5,7 @@ Installable Android builds of the MAI app.
 | File | Version | What it has |
 | --- | --- | --- |
 | mai-app-1.3.5-build12-arm64.apk | 1.3.5 build 12 | label/value rows stack on phone widths in الحصر and نظرة so nothing wraps a character per line; everything from build 11 |
+| mai-app-1.3.6-build13-arm64.apk | 1.3.6 build 13 | all per-item الحصر prices editable in الأسعار; grout and clip type selectors in الحصر; everything from build 12 |
 | mai-app-1.3.4-build11-arm64.apk | 1.3.4 build 11 | network fix: the release build now has INTERNET permission, so login actually reaches Firebase; logo launcher icon and logo on the login screen; everything from build 8 |
 | mai-app-1.3.2-build8-arm64.apk | 1.3.2 build 8 | login by email or engineer username with his email pre-filled, create-account path, remembered device; projects, الحصر, المسطحات, اختيارات العميل, prices, four reports with print, PDF and WhatsApp |
 | mai-app-1.3.1-build5-arm64.apk | 1.3.1 build 5 | login by email or engineer username, remembered device, password reset |
