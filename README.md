@@ -2,4 +2,9 @@
 
 Installable Android builds of the MAI app.
 
-- `mai-app-1.0.0-build1-arm64.apk` - version 1.0.0, build 1. arm64, installs on any modern Android phone.
+| File | Version | What it has |
+| --- | --- | --- |
+| mai-app-1.1.0-build2-arm64.apk | 1.1.0 build 2 | login, projects, الحصر, المسطحات editing, اختيارات العميل |
+| mai-app-1.0.0-build1-arm64.apk | 1.0.0 build 1 | login, projects, الحصر only |
+
+All are arm64 and install on any modern Android phone.
