@@ -4,6 +4,7 @@ Installable Android builds of the MAI app.
 
 | File | Version | What it has |
 | --- | --- | --- |
+| mai-app-preview-client-1.3.36-build43-arm64.apk | 1.3.36 build 43 | audit log: who signed in, which tabs and reports were opened, and which reports were downloaded, each line with the person and the time, readable only by the owner (admins) in a screen of its own with a person and date filter, clients and engineers see nothing; screenshots and screen recording blocked on every screen; the audit collection and its rules ship with the two-step ruleset (firestore.step1.rules / firestore.rules) and 41 rules tests; everything from build 42 |
 | mai-app-1.3.5-build12-arm64.apk | 1.3.5 build 12 | label/value rows stack on phone widths in الحصر and نظرة so nothing wraps a character per line; everything from build 11 |
 | mai-app-1.3.6-build13-arm64.apk | 1.3.6 build 13 | all per-item الحصر prices editable in الأسعار; grout and clip type selectors in الحصر; everything from build 12 |
 | mai-app-1.3.7-build14-arm64.apk | 1.3.7 build 14 | saves never overwrite a newer change made on the site or another phone: they merge per space or are refused naming the field; everything from build 13 |
